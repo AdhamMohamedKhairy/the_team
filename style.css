@@ -82,12 +82,30 @@ div{
   animation: flip 3s linear infinite;
 }
 
+#orphimg{
+  max-width: 300px;
+}
+
 @keyframes flip {
   0% {transform: rotate(0deg);}
   100% {transform: rotate(360deg);}
 }
 
+@keyframes vibr {
+  0% {transform: translate(50px);}
+  50% {transform: translate(-50px);}
+  100% {transform: translate(50px);}
+}
+
 img{
   max-width: 450px;
   margin: 60px;
+}
+
+#disc{
+  animation: flip 3s linear infinite;
+}
+
+#n{
+  animation: vibr 0.2s linear infinite;
 }
